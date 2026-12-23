@@ -1,0 +1,10 @@
+{
+  "name": "tenderline",
+  "version": "0.2.0",
+  "description": "UK public procurement intelligence for bid teams: search live tenders, inspect notices, research buyers and suppliers, and review market competition.",
+  "mcpServers": {
+    "tenderline": {
+      "httpUrl": "https://mcp.tenderline.uk/mcp"
+    }
+  }
+}
