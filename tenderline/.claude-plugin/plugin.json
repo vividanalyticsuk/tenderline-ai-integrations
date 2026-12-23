@@ -1,0 +1,24 @@
+{
+  "name": "tenderline",
+  "displayName": "Tenderline.uk",
+  "version": "0.2.0",
+  "description": "UK public procurement intelligence in your assistant: find tenders you can bid on, judge bid or no-bid, research buyers and map who wins a market, from Tenderline's connector and four procurement skills.",
+  "author": {
+    "name": "Vivid Analytics Ltd",
+    "url": "https://tenderline.uk"
+  },
+  "homepage": "https://tenderline.uk/ai-assistant",
+  "documentationUrl": "https://tenderline.uk/ai-assistant",
+  "supportUrl": "https://tenderline.uk/contact",
+  "privacyPolicyUrl": "https://tenderline.uk/privacy",
+  "termsOfServiceUrl": "https://tenderline.uk/legal",
+  "license": "MIT",
+  "keywords": [
+    "procurement",
+    "tenders",
+    "uk",
+    "public-sector",
+    "bid",
+    "mcp"
+  ]
+}

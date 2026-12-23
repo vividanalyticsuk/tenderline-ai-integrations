@@ -1,0 +1,17 @@
+{
+  "name": "tenderline",
+  "description": "Tenderline.uk plugins: UK public procurement intelligence for AI assistants.",
+  "owner": {
+    "name": "Vivid Analytics Ltd",
+    "url": "https://tenderline.uk"
+  },
+  "plugins": [
+    {
+      "name": "tenderline",
+      "source": "./tenderline",
+      "description": "UK public procurement intelligence in your assistant: find tenders you can bid on, judge bid or no-bid, research buyers and map who wins a market.",
+      "category": "productivity",
+      "homepage": "https://tenderline.uk/ai-assistant"
+    }
+  ]
+}
